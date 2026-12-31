@@ -1,0 +1,21 @@
+name: Run problem tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run every problem file
+        run: |
+          for f in $(find . -name '*.js' -not -path './node_modules/*'); do
+            echo "== $f"
+            node "$f"
+          done
