@@ -21,7 +21,7 @@ I post what I learn daily on [LinkedIn](https://www.linkedin.com/in/sourabh-sing
 | 3 | Hash map complement, two pointers | [Two Sum](01-arrays/two-sum.js), [Reverse Array In Place](01-arrays/reverse-array.js) |
 | 4 | Triple reversal | [Rotate Array](01-arrays/rotate-array.js), Move Zeroes re-solve |
 | 5 | Strings + hashing | [Valid Anagram](02-strings-hashing/valid-anagram.js), [First Unique Character](02-strings-hashing/first-unique-character.js) |
-| 6 | Grouping with a Map key | Group Anagrams — in progress |
+| 6 | Grouping with a Map key | [Group Anagrams](02-strings-hashing/group-anagrams.js) |
 
 ## Patterns banked so far
 

@@ -9,3 +9,4 @@ Wrong pattern, edge case, or complexity error — reviewed weekly, re-solved aft
 | 4 | Rotate Array | Forgot `k` can be larger than `n` | `k %= n` before the triple reversal |
 | 5 | Valid Anagram | Said space O(1) | Space is O(k), k = distinct characters in the Map (max 26 for lowercase letters) |
 | 5 | First Unique Character | `int` instead of `let`, loop stopped one character early, missing `if`, returned `[i]` and `false` | `let`, `i < s.length`, return `i`, return `-1` when none |
+| 6 | Group Anagrams | Wrote `groups.value()` | Map method is `groups.values()` (with s) |
