@@ -22,6 +22,7 @@ I post what I learn daily on [LinkedIn](https://www.linkedin.com/in/sourabh-sing
 | 4 | Triple reversal | [Rotate Array](01-arrays/rotate-array.js), Move Zeroes re-solve |
 | 5 | Strings + hashing | [Valid Anagram](02-strings-hashing/valid-anagram.js), [First Unique Character](02-strings-hashing/first-unique-character.js) |
 | 6 | Grouping with a Map key | [Group Anagrams](02-strings-hashing/group-anagrams.js) |
+| 7 | Prefix sum | [Range Sum Query](03-prefix-sum/range-sum-query.js) |
 
 ## Patterns banked so far
 
@@ -29,6 +30,7 @@ I post what I learn daily on [LinkedIn](https://www.linkedin.com/in/sourabh-sing
 - "Same characters / frequency" → Map count up, count down
 - "First with count 1" → count everything first, then scan again
 - "Group by the same property" → one common key per group, Map of key → group
+- "Sum of a range, asked many times" → prefix sums, one subtraction per query
 - Contiguous subarray, best-so-far → Kadane's: restart or extend
 - Rotate in place → triple reversal, `k %= n` first
 - Move elements, keep order → read/write pointers
